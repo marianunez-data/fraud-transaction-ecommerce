@@ -270,7 +270,7 @@ streamlit run app.py
 
 ## Author
 
-**Maria Nunez**, Data Scientist
+**Maria Camila Gonzalez Nuñez**, Data Scientist
 
 [![GitHub](https://img.shields.io/badge/GitHub-marianunez--data-181717?logo=github)](https://github.com/marianunez-data)
 
